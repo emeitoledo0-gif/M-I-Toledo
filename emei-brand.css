@@ -1,0 +1,60 @@
+/* EMEI TOLEDO STUDIO — Design tokens */
+:root {
+  --color-burgundy: #642B3A;
+  --color-navy: #243B59;
+  --color-off-white: #F3EFE8;
+  --color-charcoal: #252525;
+
+  --background-primary: var(--color-off-white);
+  --background-secondary: #FFFFFF;
+  --background-dark: var(--color-charcoal);
+
+  --text-primary: var(--color-charcoal);
+  --text-secondary: var(--color-navy);
+  --text-accent: var(--color-burgundy);
+  --text-light: #FFFFFF;
+
+  --button-primary-bg: var(--color-burgundy);
+  --button-primary-text: #FFFFFF;
+  --button-secondary-bg: var(--color-navy);
+  --button-secondary-text: #FFFFFF;
+
+  --border-color: rgba(36, 59, 89, 0.18);
+
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Montserrat", Arial, sans-serif;
+}
+
+/* Global typography and base styling */
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--background-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+h1, h2 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+h3, h4, h5, h6,
+button, input, textarea, select, nav {
+  font-family: var(--font-body);
+}
+
+button,
+.button-primary {
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+
+/* Accessible keyboard focus */
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 3px;
+}
